@@ -4,7 +4,7 @@
 
 **🌧 Overview**
 
-This project analyzes the drivers of flood occurrences in China between 1990 and 2023 using a combination of supervised learning, unsupervised learning, and time-series forecasting. Using EM-DAT disaster data merged with World Bank socioeconomic and environmental indicators, the analysis explores patterns, correlations, and predictive models for flood frequency. The project aims to minimize the financial impact of disasters by providing insights and forecasts that allows for proactive moving of assets, altering agricultural plans, and implementing evacuation and preparedness measures. 
+This project analyzes the drivers of flood occurrences in China between 1990 and 2023 using a combination of supervised learning, unsupervised learning, and time-series forecasting. The project aims to minimize the financial impact of disasters by providing insights and forecasts that allows for proactive moving of assets, altering agricultural plans, and implementing evacuation and preparedness measures. 
 
 --- 
 
