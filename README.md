@@ -2,13 +2,13 @@
 
 *A Machine Learning + Time Series Analysis Project*
 
-**🌧 Overview**
+**Overview**
 
 This project analyzes the drivers of flood occurrences in China between 1990 and 2023 using a combination of supervised learning, unsupervised learning, and time-series forecasting. The project aims to minimize the financial impact of disasters by providing insights and forecasts that allows for proactive moving of assets, altering agricultural plans, and implementing evacuation and preparedness measures. 
 
 --- 
 
-**📌 Key Techniques**
+**Key Techniques**
 
 - Regression Models: Ridge, Lasso, Random Forest, Gradient Boosting, XGBoost
 
@@ -20,16 +20,16 @@ This project analyzes the drivers of flood occurrences in China between 1990 and
 
   
 
-**💻 Tech Stack**: Python, Pandas, NumPy, Scikit-Learn, XGBoost, Statsmodels, Matplotlib, Seaborn
+**Tech Stack**: Python, Pandas, NumPy, Scikit-Learn, XGBoost, Statsmodels, Matplotlib, Seaborn
 
 ---
-**🗂 Dataset**
+**Dataset**
 
 - Sources: EM-DAT, World Bank
 
 - Variables: CO₂ emissions, GDP, forest coverage, population, freshwater withdrawal, mining index, urbanization
 ---
-**🔍 Highlights**
+**Highlights**
 
 - XGBoost achieved the best performance
 
@@ -41,7 +41,7 @@ This project analyzes the drivers of flood occurrences in China between 1990 and
 
 ---
 
-**📚 Results**
+**Results**
 
 - Ensemble models outperform linear models
 
